@@ -3,6 +3,8 @@ requirements
 - cmake for Windows
 - WSL for Windows 10
 - msys as the part of mingw => MinGW/msys/
+
+compile it as follows
 `
 :/mnt/c/StormLib$ cmake.exe  CMakeLists.txt  
 -D CMAKE_C_COMPILER='C:/MinGW/bin/gcc.exe' 
